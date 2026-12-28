@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mansi More — Portfolio for Paper &amp; Practice</title>
+<meta name="description" content="Two interactive pieces by Mansi More, made for the Paper & Practice creative retreat in Chios, Greece.">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:#f6efe3;color:#2b2620;font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:880px;margin:0 auto;padding:64px 24px 72px}
+  header{text-align:center;margin-bottom:56px}
+  .kicker{font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#a4552f;margin:0 0 18px}
+  h1{font-size:44px;line-height:1.12;font-weight:400;margin:0 0 8px}
+  h1 em{font-style:italic;color:#a4552f}
+  .sub{font-size:18px;color:#5c5347;max-width:600px;margin:18px auto 0}
+  .rule{width:56px;height:2px;background:#a4552f;margin:28px auto 0}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  @media (max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:34px}}
+  .card{display:block;background:#fffdf7;border:1px solid #e3d9c4;border-radius:14px;overflow:hidden;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(43,38,32,.14)}
+  .thumb{height:190px;display:flex;align-items:center;justify-content:center;font-size:64px}
+  .thumb.vanity{background:linear-gradient(135deg,#1c1226,#3d1f33 55%,#7a2e3f)}
+  .thumb.greek{background:linear-gradient(135deg,#0e2f45,#1d6a7a 55%,#e8dcc3)}
+  .card-body{padding:22px 24px 26px}
+  .card-body h2{font-size:23px;font-weight:400;margin:0 0 4px}
+  .card-body .tag{font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#a4552f;margin:0 0 10px}
+  .card-body p{font-size:15.5px;color:#5c5347;margin:0 0 16px}
+  .cta{font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:.06em;color:#a4552f}
+  .cta span{display:inline-block;transition:transform .18s ease}
+  .card:hover .cta span{transform:translateX(4px)}
+  footer{margin-top:60px;text-align:center;font-family:Helvetica,Arial,sans-serif;font-size:13px;color:#8a7f6d;line-height:1.9}
+  footer a{color:#a4552f;text-decoration:none}
+  footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="kicker">Portfolio &middot; Paper &amp; Practice Retreat</p>
+    <h1>Mansi More<br><em>drawing, made playable</em></h1>
+    <p class="sub">Two interactive pieces about returning to the page: one re-sees a reflection through art history, the other turns a room into a sketchbook. Made for the Paper &amp; Practice retreat in Chios, Greece.</p>
+    <div class="rule"></div>
+  </header>
+
+  <div class="grid">
+    <a class="card" href="./vanity/">
+      <div class="thumb vanity" aria-hidden="true">&#128132;</div>
+      <div class="card-body">
+        <h2>The Vanity Mirror</h2>
+        <p class="tag">Interactive illustration</p>
+        <p>A New York vanity at night. Pick a lipstick and her reflection is remade as pop art, cubism, impressionism or surrealism, and each style leaves its mark on the room. Write on the mirror, spray the perfume, collect all four prints.</p>
+        <p class="cta">Open the piece <span>&rarr;</span></p>
+      </div>
+    </a>
+
+    <a class="card" href="./greek/">
+      <div class="thumb greek" aria-hidden="true">&#127963;</div>
+      <div class="card-body">
+        <h2>Greek Doorway Room</h2>
+        <p class="tag">Interactive 3D sketchbook</p>
+        <p>A walkable Greek room that opens onto a seaside terrace. Click anything and it becomes a pencil study with a drawing prompt for your sketchbook. Draw graphite on the walls and change the season outside.</p>
+        <p class="cta">Open the piece <span>&rarr;</span></p>
+      </div>
+    </a>
+  </div>
+
+  <footer>
+    Made for the Paper &amp; Practice retreat, Descoverartists, Chios &middot; April 12&ndash;18, 2027<br>
+    Mansi More &middot; <a href="https://www.linkedin.com/in/mansimore1">LinkedIn</a> &middot; <a href="mailto:mansi.more@uni.minerva.edu">mansi.more@uni.minerva.edu</a>
+  </footer>
+</div>
+</body>
+</html>
